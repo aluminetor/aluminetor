@@ -1,8 +1,8 @@
-I'm a developer from Colombia interested in **Python, backend development, and automation**.
+I'm a software development student from Colombia. I build hands-on projects in **Python, backend development, and telecom operations**.
 
 I enjoy learning how things work, solving problems, and building tools that make everyday tasks easier.
 
-Right now, I'm focusing on improving my programming skills through hands-on projects and exploring areas like APIs, network automation, and AI agents.
+My current focus is learning how network teams use inventory, monitoring, and automation together. I practice with simulated data in personal labs.
 
 ###  Some of my projects
 
@@ -11,11 +11,11 @@ Right now, I'm focusing on improving my programming skills through hands-on proj
 - **[AgentBootDev](https://github.com/aluminetor/agentbootdev)** — A Python coding agent that can read, write, and execute files.
 - **[MyStudyDiary](https://github.com/aluminetor/MyStudyDiary)** — A simple web app for tracking study sessions and learning progress.
 
-###  Currently learning
+### Currently learning
 
-I'm continuing to strengthen my foundations in computer science, backend development, and software engineering.
-
-I believe the best way to learn is to build things, make mistakes, and keep improving.
+- Using NetBox to document sites, circuits, and interfaces, then tracing a simulated alert back to the relevant link.
+- Querying NetBox from n8n with a read-only API workflow.
+- Building operational dashboards from ticket data and learning SQL and Power BI.
 
 ---
 
