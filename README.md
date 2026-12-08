@@ -4,12 +4,14 @@ I enjoy learning how things work, solving problems, and building tools that make
 
 My current focus is learning how network teams use inventory, monitoring, and automation together. I practice with simulated data in personal labs.
 
-###  Some of my projects
+### Projects
 
-- **[AegisTrace](https://github.com/aluminetor/AegisTrace)** — A Python API observability tool that detects anomalies and explores AI-assisted incident diagnostics.
-- **[NetOps Mini](https://github.com/aluminetor/netops-mini)** — A small network monitoring system that automatically creates incident tickets.
-- **[AgentBootDev](https://github.com/aluminetor/agentbootdev)** — A Python coding agent that can read, write, and execute files.
-- **[MyStudyDiary](https://github.com/aluminetor/MyStudyDiary)** — A simple web app for tracking study sessions and learning progress.
+- **[NetBox Lab](https://github.com/aluminetor/netbox-lab)**: a personal telecom inventory lab. NetBox runs with Docker Compose and contains fictional sites, circuits, and devices for diagnosis practice.
+- **[NetOps Mini](https://github.com/aluminetor/netops-mini)**: a FastAPI simulator that turns latency alerts into SQLite tickets. A Streamlit dashboard shows incidents and lets you close them.
+- **[NetProbe](https://github.com/aluminetor/NetProbe)**: a Python CLI for learning CIDR, DNS resolution, and basic TCP connectivity in a lab.
+- **[AegisTrace](https://github.com/aluminetor/AegisTrace)**: an experiment in Python API observability, anomaly detection, and AI-assisted incident diagnosis.
+- **[MyStudyDiary](https://github.com/aluminetor/MyStudyDiary)**: a web app for tracking study sessions and learning progress.
+- **[AgentBootDev](https://github.com/aluminetor/agentbootdev)**: a Python coding-agent exercise.
 
 ### Currently learning
 
